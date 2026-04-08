@@ -240,10 +240,9 @@ DATASETS_CONFIG = {
         "data_file": "hotpotqa_demo_results_top10.json",
         "qrels_file": "hotpotqa_test.tsv",
         "examples": [
-            "What is the first two words of the fifth studio album of Joseph Edgar Foreman?",
-            "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
-            'The director of the romantic comedy "Big Stone Gap" is based in what New York city?',
-        ],
+            "When did the American rock singer which performed Recorded covers died?",
+            "What drummer stared along side a former president of the screen actors guild in a 2005 film?", 
+            ],
     },
     "FiQA-2018": {
         "data_file": "fiqa_demo_results.json",
@@ -251,9 +250,16 @@ DATASETS_CONFIG = {
         "examples": [
             "How do you determine “excess cash” for Enterprise Value calculations from a balance sheet?",
             "What are the consequences of IRS “reclassification” on both employer and employee?",
-            "Is working on a W2 basis, with benefits paid to me, a good idea?"
-        ],
+                    ],
     },
+    "TREC-COVID": {
+    "data_file": "trec-covid_demo_results.json",
+    "qrels_file": "trec-covid_test.tsv",
+    "examples": [
+        "What are the longer-term complications of those who recover from COVID-19?"
+                , "how does the coronavirus respond to changes in the weather?", 
+          ],
+},
 }
 
 
